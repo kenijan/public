@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santhirasegram Kenijan | Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="load.css">
+  </head>
+  <body>
+    <!-- ===== LOADER ===== -->
+    <div class="loader-container" id="loader">
+      <div class="spinner">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="loader-text">Loading Portfolio</div>
+      <div class="loader-name">Santhirasegram Kenijan</div>
+      <div class="loader-subtitle">Student & Full Stack Developer</div>
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="website-content" id="websiteContent">
+      <!-- Overlay for Mobile Menu -->
+      <div class="overlay" id="overlay"></div>
+
+      <!-- Header with OLD LOGO -->
+      <header id="header">
+        <div class="container">
+          <nav>
+            <!-- OLD LOGO -->
+            <div class="logo magnetic-btn"><span>kenijan</span> 👨‍💻</div>
+
+            <!-- Desktop Navigation -->
+            <ul class="nav-links">
+              <li><a href="#home" class="magnetic-btn">Home 🏠</a></li>
+              <li><a href="#about" class="magnetic-btn">About 👨‍🎓</a></li>
+              <li><a href="#skills" class="magnetic-btn">Skills ⚡</a></li>
+              <li><a href="#projects" class="magnetic-btn">Projects 💼</a></li>
+              <li><a href="#tools" class="magnetic-btn">Tools ⚙️</a></li>
+              <li><a href="#contact" class="magnetic-btn">Contact 📞</a></li>
+            </ul>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <canvas id="webgl-background"></canvas>
+        <div class="container">
+          <div class="hero-content">
+            <div class="profile-img-container">
+              <img
+                src="https://firebasestorage.googleapis.com/v0/b/fir-ab18c.appspot.com/o/(1)1000682838.jpg?alt=media&token=05b380f0-9413-415b-aef0-3578bdaee403"
+                alt="Santhirasegram Kenijan"
+                class="profile-img floating"
+              />
+            </div>
+            <h1>Santhirasegram Kenijan</h1>
+            <h2>Student & Full Stack Developer 💻</h2>
+            <p>
+              Passionate about creating elegant solutions to complex problems
+              through code. With 2 years of experience in web development. 🚀
+            </p>
+            <div class="btn-container">
+              <!-- OLD BUTTON STYLES with magnetic effect -->
+              <a href="#projects" class="btn magnetic-btn">View My Work 🎯</a>
+              <a href="#contact" class="btn btn-outline magnetic-btn"
+                >Get In Touch 👋</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section - IMPROVED -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-title">
+            <h2>About Me 🤔</h2>
+          </div>
+          <div class="about-content">
+            <div class="about-text">
+              <h3>Hello! I'm Santhirasegram Kenijan 👋</h3>
+              <p>
+                I'm a passionate and dedicated student and full-stack developer
+                with 2+ years of hands-on experience in building modern,
+                responsive, and user-friendly web applications. My programming
+                journey began with Python 🐍, and I've since expanded my
+                expertise to encompass the full spectrum of web development
+                technologies.
+              </p>
+              <p>
+                I specialize in transforming complex challenges into elegant,
+                intuitive solutions. My approach combines technical expertise
+                with a keen eye for design, ensuring that every project not only
+                functions flawlessly but also delivers an exceptional user
+                experience.
+              </p>
+              <p>
+                Currently pursuing my degree in Computer Science, I balance
+                academic rigor with real-world development experience. When I'm
+                not immersed in code, you'll find me exploring cutting-edge
+                technologies 📱, contributing to open-source projects, or diving
+                deep into computer science concepts to expand my knowledge
+                horizon.
+              </p>
+              <p>
+                I thrive on challenges and am always eager to tackle new
+                problems, learn emerging technologies, and collaborate on
+                innovative projects. Let's build something amazing together! 🌟
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section - FIXED -->
+      <section class="skills-section section" id="skills">
+        <div class="container">
+          <div class="section-title">
+            <h2>My Skills ⚡</h2>
+          </div>
+          <div class="skills-container">
+            <div class="skills-track">
+              <!-- Complete set of skills -->
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <h4>Python</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                <h4>JavaScript</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <h4>HTML5</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                <h4>CSS3</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-react"></i></div>
+                <h4>React</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                <h4>Node.js</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h4>MongoDB</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                <h4>Git</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-sass"></i></div>
+                <h4>SASS</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-php"></i></div>
+                <h4>PHP</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                <h4>Bash</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h4>SQL</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <h4>Java</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-vuejs"></i></div>
+                <h4>Vue.js</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+                <h4>Bootstrap</h4>
+              </div>
+              <!-- Duplicate for seamless scrolling -->
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <h4>Python</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                <h4>JavaScript</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <h4>HTML5</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                <h4>CSS3</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-react"></i></div>
+                <h4>React</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                <h4>Node.js</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h4>MongoDB</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                <h4>Git</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-sass"></i></div>
+                <h4>SASS</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-php"></i></div>
+                <h4>PHP</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                <h4>Bash</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h4>SQL</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <h4>Java</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-vuejs"></i></div>
+                <h4>Vue.js</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+                <h4>Bootstrap</h4>
+              </div>
+            </div>
+
+            <div class="skills-track skills-track-2">
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-laravel"></i></div>
+                <h4>Laravel</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-docker"></i></div>
+                <h4>Docker</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-aws"></i></div>
+                <h4>AWS</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-figma"></i></div>
+                <h4>Figma</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-npm"></i></div>
+                <h4>NPM</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-wordpress"></i></div>
+                <h4>WordPress</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-ubuntu"></i></div>
+                <h4>Linux</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-fire"></i></div>
+                <h4>Firebase</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h4>Responsive</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-search"></i></div>
+                <h4>SEO</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+                <h4>UI/UX</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                <h4>Data Analysis</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                <h4>REST APIs</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-code-branch"></i></div>
+                <h4>Agile</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-bug"></i></div>
+                <h4>Debugging</h4>
+              </div>
+              <!-- Duplicate for seamless scrolling -->
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-laravel"></i></div>
+                <h4>Laravel</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-docker"></i></div>
+                <h4>Docker</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-aws"></i></div>
+                <h4>AWS</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-figma"></i></div>
+                <h4>Figma</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-npm"></i></div>
+                <h4>NPM</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-wordpress"></i></div>
+                <h4>WordPress</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-ubuntu"></i></div>
+                <h4>Linux</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-fire"></i></div>
+                <h4>Firebase</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h4>Responsive</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-search"></i></div>
+                <h4>SEO</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+                <h4>UI/UX</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                <h4>Data Analysis</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                <h4>REST APIs</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-code-branch"></i></div>
+                <h4>Agile</h4>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-bug"></i></div>
+                <h4>Debugging</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section - DYNAMIC FROM FIREBASE -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-title">
+            <h2>My Projects 🚀</h2>
+          </div>
+          <div class="projects-container">
+            <div class="projects-track" id="projectsTrack">
+              <!-- Projects will be dynamically inserted here by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW Tools Section WITH SCROLLING ANIMATION -->
+      <section class="tools-section section" id="tools">
+        <div class="container">
+          <div class="section-title">
+            <h2>My Development Tools ⚙️</h2>
+          </div>
+          <div class="tools-container">
+            <div class="tools-track">
+              <!-- Development Tools -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-vscode"></i></div>
+                <h4>VS Code</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-git-alt"></i></div>
+                <h4>Git</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-github"></i></div>
+                <h4>GitHub</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-npm"></i></div>
+                <h4>NPM</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-yarn"></i></div>
+                <h4>Yarn</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-terminal"></i></div>
+                <h4>Terminal</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-docker"></i></div>
+                <h4>Docker</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-jira"></i></div>
+                <h4>Jira</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-code"></i></div>
+                <h4>Postman</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-server"></i></div>
+                <h4>Vercel</h4>
+              </div>
+              <!-- Design Tools -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-figma"></i></div>
+                <h4>Figma</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-adobe"></i></div>
+                <h4>Adobe XD</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-paint-brush"></i></div>
+                <h4>Photoshop</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-palette"></i></div>
+                <h4>Illustrator</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-crop-alt"></i></div>
+                <h4>Responsive Tools</h4>
+              </div>
+              <!-- Duplicate for seamless scrolling -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-vscode"></i></div>
+                <h4>VS Code</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-git-alt"></i></div>
+                <h4>Git</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-github"></i></div>
+                <h4>GitHub</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-npm"></i></div>
+                <h4>NPM</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-yarn"></i></div>
+                <h4>Yarn</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-terminal"></i></div>
+                <h4>Terminal</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-docker"></i></div>
+                <h4>Docker</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-jira"></i></div>
+                <h4>Jira</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-code"></i></div>
+                <h4>Postman</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-server"></i></div>
+                <h4>Vercel</h4>
+              </div>
+            </div>
+
+            <div class="tools-track tools-track-2">
+              <!-- Deployment Tools -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-aws"></i></div>
+                <h4>AWS</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-fire"></i></div>
+                <h4>Firebase</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon">
+                  <i class="fab fa-digital-ocean"></i>
+                </div>
+                <h4>DigitalOcean</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-heroku"></i></div>
+                <h4>Heroku</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-cloud"></i></div>
+                <h4>Netlify</h4>
+              </div>
+              <!-- Productivity Tools -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-slack"></i></div>
+                <h4>Slack</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-discord"></i></div>
+                <h4>Discord</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-trello"></i></div>
+                <h4>Trello</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-sticky-note"></i></div>
+                <h4>Notion</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-calendar-alt"></i></div>
+                <h4>Calendar</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-stopwatch"></i></div>
+                <h4>Time Tracking</h4>
+              </div>
+              <!-- Testing Tools -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-vial"></i></div>
+                <h4>Jest</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-bug"></i></div>
+                <h4>Testing Library</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-chart-bar"></i></div>
+                <h4>Google Analytics</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-search"></i></div>
+                <h4>SEO Tools</h4>
+              </div>
+              <!-- Duplicate for seamless scrolling -->
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-aws"></i></div>
+                <h4>AWS</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-fire"></i></div>
+                <h4>Firebase</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon">
+                  <i class="fab fa-digital-ocean"></i>
+                </div>
+                <h4>DigitalOcean</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fab fa-heroku"></i></div>
+                <h4>Heroku</h4>
+              </div>
+              <div class="tool-card">
+                <div class="tool-icon"><i class="fas fa-cloud"></i></div>
+                <h4>Netlify</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="section-title">
+            <h2>Get In Touch 📞</h2>
+          </div>
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>kenijan@proton.me</div>
+              </div>
+            </div>
+            <p>
+              Feel free to reach out if you're looking for a developer, have a
+              question, or just want to connect. I'm always open to discussing
+              new projects and opportunities! ✨
+            </p>
+
+            <div class="social-links">
+              <a
+                href="https://linkedin.com/in/kenijan"
+                class="social-link"
+                target="_blank"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://github.com/kenijan"
+                class="social-link"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://instagram.com/_kenijan"
+                class="social-link"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://twitter.com/_kenijan"
+                class="social-link"
+                target="_blank"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="https://t.me/kenijan" class="social-link" target="_blank"
+                ><i class="fab fa-telegram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <p>
+            &copy; 2023 Santhirasegram Kenijan. Made with
+            <span class="heart">❤️</span> and lots of code.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // ===== LOADER SCRIPT =====
+      document.addEventListener("DOMContentLoaded", function () {
+        const loader = document.getElementById("loader");
+        const websiteContent = document.getElementById("websiteContent");
+        const progressBar = document.getElementById("progressBar");
+
+        let progress = 0;
+        const totalTime = 3000; // 3 seconds
+        const intervalTime = 30;
+
+        const progressInterval = setInterval(() => {
+          progress += (intervalTime / totalTime) * 100;
+          progressBar.style.width = Math.min(progress, 100) + "%";
+
+          if (progress >= 100) {
+            clearInterval(progressInterval);
+
+            setTimeout(() => {
+              loader.classList.add("hidden");
+              setTimeout(() => {
+                websiteContent.classList.add("visible");
+                initWebGL(); // Initialize WebGL after loading
+              }, 300);
+            }, 300);
+          }
+        }, intervalTime);
+
+        // ===== FIXED MOBILE NAVIGATION =====
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.querySelector(".nav-links");
+        const overlay = document.getElementById("overlay");
+        const navItems = document.querySelectorAll(".nav-links a");
+
+        // Toggle mobile menu
+        function toggleMobileMenu() {
+          hamburger.classList.toggle("active");
+          navLinks.classList.toggle("active");
+          overlay.classList.toggle("active");
+          document.body.style.overflow = navLinks.classList.contains("active")
+            ? "hidden"
+            : "";
+        }
+
+        // Hamburger click
+        hamburger.addEventListener("click", toggleMobileMenu);
+
+        // Overlay click
+        overlay.addEventListener("click", toggleMobileMenu);
+
+        // Close menu when clicking nav items
+        navItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            if (window.innerWidth <= 768) {
+              toggleMobileMenu();
+            }
+          });
+        });
+
+        // Close menu on window resize
+        window.addEventListener("resize", () => {
+          if (window.innerWidth > 768) {
+            hamburger.classList.remove("active");
+            navLinks.classList.remove("active");
+            overlay.classList.remove("active");
+            document.body.style.overflow = "";
+          }
+        });
+
+        // ===== FIXED HEADER SCROLL =====
+        const header = document.getElementById("header");
+        window.addEventListener("scroll", function () {
+          if (window.scrollY > 100) {
+            header.classList.add("scrolled");
+          } else {
+            header.classList.remove("scrolled");
+          }
+
+          // Update active nav link
+          const sections = document.querySelectorAll("section[id]");
+          let current = "";
+          sections.forEach((section) => {
+            const sectionTop = section.offsetTop - header.offsetHeight;
+            const sectionHeight = section.offsetHeight;
+            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+              current = section.getAttribute("id");
+            }
+          });
+
+          navItems.forEach((item) => {
+            item.classList.remove("active");
+            if (item.getAttribute("href").substring(1) === current) {
+              item.classList.add("active");
+            }
+          });
+        });
+
+        // ===== OLD MAGNETIC BUTTON EFFECT =====
+        document.querySelectorAll(".magnetic-btn").forEach((button) => {
+          button.addEventListener("mousemove", function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+
+            const deltaX = ((x - centerX) / centerX) * 10;
+            const deltaY = ((y - centerY) / centerY) * 10;
+
+            this.style.transform = `translate(${deltaX}px, ${deltaY}px)`;
+          });
+
+          button.addEventListener("mouseleave", function () {
+            this.style.transform = "translate(0, 0)";
+          });
+        });
+
+        // ===== OLD RIPPLE EFFECT FOR BUTTONS =====
+        document.querySelectorAll(".btn").forEach((button) => {
+          button.addEventListener("click", function (e) {
+            const ripple = document.createElement("span");
+            ripple.classList.add("ripple");
+
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+
+            ripple.style.width = ripple.style.height = size + "px";
+            ripple.style.left = x + "px";
+            ripple.style.top = y + "px";
+
+            this.appendChild(ripple);
+
+            setTimeout(() => {
+              ripple.remove();
+            }, 600);
+          });
+        });
+
+        // ===== FIXED WEBGL BACKGROUND =====
+        function initWebGL() {
+          const canvas = document.getElementById("webgl-background");
+          if (!canvas) return;
+
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(
+            75,
+            window.innerWidth / window.innerHeight,
+            0.1,
+            1000
+          );
+          const renderer = new THREE.WebGLRenderer({
+            canvas: canvas,
+            alpha: true,
+            antialias: true,
+          });
+
+          renderer.setSize(window.innerWidth, window.innerHeight);
+          renderer.setClearColor(0x000000, 0);
+
+          // Create particles
+          const particlesGeometry = new THREE.BufferGeometry();
+          const particlesCount = 1200;
+          const posArray = new Float32Array(particlesCount * 3);
+
+          for (let i = 0; i < particlesCount * 3; i++) {
+            posArray[i] = (Math.random() - 0.5) * 8;
+          }
+
+          particlesGeometry.setAttribute(
+            "position",
+            new THREE.BufferAttribute(posArray, 3)
+          );
+
+          const particlesMaterial = new THREE.PointsMaterial({
+            size: 0.008,
+            color: 0xffffff,
+            transparent: true,
+            opacity: 0.7,
+          });
+
+          const particlesMesh = new THREE.Points(
+            particlesGeometry,
+            particlesMaterial
+          );
+          scene.add(particlesMesh);
+
+          camera.position.z = 5;
+
+          // Mouse movement effect
+          let mouseX = 0;
+          let mouseY = 0;
+
+          document.addEventListener("mousemove", (event) => {
+            mouseX = (event.clientX / window.innerWidth) * 2 - 1;
+            mouseY = -(event.clientY / window.innerHeight) * 2 + 1;
+          });
+
+          // Animation
+          function animate() {
+            requestAnimationFrame(animate);
+
+            particlesMesh.rotation.x += 0.0003;
+            particlesMesh.rotation.y += 0.0005;
+
+            // Smooth mouse interaction
+            particlesMesh.rotation.y += mouseX * 0.0003;
+            particlesMesh.rotation.x += mouseY * 0.0003;
+
+            renderer.render(scene, camera);
+          }
+
+          animate();
+
+          // Handle resize
+          window.addEventListener("resize", () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+          });
+        }
+
+        // ===== FIXED SMOOTH SCROLLING =====
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href");
+            if (targetId === "#") return;
+
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+              const headerHeight = header.offsetHeight;
+              const targetPosition = targetElement.offsetTop - headerHeight;
+
+              window.scrollTo({
+                top: targetPosition,
+                behavior: "smooth",
+              });
+            }
+          });
+        });
+
+        // ===== ENSURE ALL CARDS ARE VISIBLE =====
+        function ensureCardVisibility() {
+          const skillCards = document.querySelectorAll(".skill-card");
+          const toolCards = document.querySelectorAll(".tool-card");
+          const projectCards = document.querySelectorAll(".project-card");
+
+          // Ensure all skill cards have proper styling
+          skillCards.forEach((card) => {
+            card.style.display = "flex";
+            card.style.flexDirection = "column";
+            card.style.justifyContent = "center";
+            card.style.alignItems = "center";
+          });
+
+          // Ensure all tool cards have proper styling
+          toolCards.forEach((card) => {
+            card.style.display = "flex";
+            card.style.flexDirection = "column";
+            card.style.justifyContent = "center";
+            card.style.alignItems = "center";
+          });
+
+          // Ensure all project cards are visible
+          projectCards.forEach((card) => {
+            card.style.visibility = "visible";
+            card.style.opacity = "1";
+          });
+        }
+
+        // Initialize on load
+        window.addEventListener("load", () => {
+          ensureCardVisibility();
+        });
+
+        // Re-check on resize
+        window.addEventListener("resize", ensureCardVisibility);
+      });
+    </script>
+    <!-- Add Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    <script>
+      // Your Firebase configuration
+      const firebaseConfig = {
+        apiKey: "AIzaSyBZQOkbTCKK5vt7ZBBAJmXbmhotrJN1AFs",
+        authDomain: "kenijan.firebaseapp.com",
+        databaseURL:
+          "https://kenijan-default-rtdb.asia-southeast1.firebasedatabase.app",
+        projectId: "kenijan",
+        storageBucket: "kenijan.firebasestorage.app",
+        messagingSenderId: "467363930885",
+        appId: "1:467363930885:web:74e24d6c286ef08f6dcd6c",
+        measurementId: "G-7N3E56Y3DE",
+      };
+
+      // Initialize Firebase [citation:1]
+      firebase.initializeApp(firebaseConfig);
+
+      // Get a reference to the database service [citation:4]
+      const database = firebase.database();
+
+      // ===== FIREBASE PROJECTS LOADING =====
+      function loadProjectsFromFirebase() {
+        // Reference to your projects in Firebase [citation:4]
+        const projectsRef = database.ref("projects");
+
+        // Listen for data changes (realtime updates) [citation:4]
+        projectsRef.on(
+          "value",
+          (snapshot) => {
+            const projectsData = snapshot.val();
+            const projectsTrack = document.getElementById("projectsTrack");
+
+            if (!projectsData) {
+              projectsTrack.innerHTML =
+                '<p class="no-projects">No projects found in database.</p>';
+              return;
+            }
+
+            // Clear existing content
+            projectsTrack.innerHTML = "";
+
+            // Create an array of project cards
+            const projectCards = [];
+
+            // Loop through each project and create HTML [citation:4][citation:10]
+            Object.keys(projectsData).forEach((projectId) => {
+              const project = projectsData[projectId];
+
+              const projectCard = `
+                <div class="project-card">
+                    <img src="${
+                      project.image ||
+                      "https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                    }" 
+                         alt="${project.title}" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">${project.title}</h3>
+                        <p class="project-desc">${project.description}</p>
+                        <div class="project-links">
+                            ${
+                              project.demoLink
+                                ? `<a href="${project.demoLink}" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>`
+                                : ""
+                            }
+                            ${
+                              project.sourceCode
+                                ? `<a href="${project.sourceCode}" class="project-link" target="_blank"><i class="fab fa-github"></i> Source Code</a>`
+                                : ""
+                            }
+                        </div>
+                    </div>
+                </div>
+            `;
+
+              projectCards.push(projectCard);
+            });
+
+            // Add all project cards (with duplicates for seamless scrolling)
+            projectsTrack.innerHTML =
+              projectCards.join("") + projectCards.join("");
+          },
+          (error) => {
+            console.error("Error loading projects:", error);
+            document.getElementById("projectsTrack").innerHTML =
+              '<p class="error-message">Error loading projects. Please check console.</p>';
+          }
+        );
+      }
+
+      // Call this function after website content is visible
+      window.addEventListener("load", () => {
+        // Small delay to ensure everything is loaded
+        setTimeout(() => {
+          loadProjectsFromFirebase();
+        }, 500);
+      });
+    </script>
+  </body>
+</html>
